@@ -1,0 +1,10 @@
+similarity_thresholds:
+  high_risk: 0.3
+  medium_risk: 0.6
+
+amount_multiplier_threshold: 3.0
+
+signals:
+  new_device: true
+  geo_change: true
+  night_time: true

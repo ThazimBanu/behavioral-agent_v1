@@ -1,0 +1,9 @@
+{
+  "amount": 4800,
+  "merchant_mcc": 5732,
+  "timestamp": "2025-01-01T03:14:00Z",
+  "geo_country": "US",
+  "channel": "MOBILE",
+  "device_id": "new-device-123",
+  "hour_of_day": 3
+}
